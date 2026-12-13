@@ -1,5 +1,3 @@
-from collections import Counter
-
 def parse_input(data: str) -> list[str]:
     """Parse the input data.
 

@@ -1,5 +1,3 @@
-from collections import deque
-
 BETWEEN = {}
 SHIFT = {}
 COORDINATES = {}
